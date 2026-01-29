@@ -131,10 +131,11 @@
         .logo {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
+            gap: 0.5rem;
             text-decoration: none;
             flex-shrink: 0;
             transition: opacity 0.3s ease;
+            padding: 2px 0;
         }
 
         .logo:hover {
@@ -142,10 +143,11 @@
         }
 
         .logo-image {
-            height: clamp(36px, 4vw, 52px);
+            height: clamp(32px, 4.5vw, 48px);
             width: auto;
             object-fit: contain;
-            filter: brightness(1.1);
+            display: block;
+            border-radius: 8px;
         }
 
         .logo-text-group {
@@ -675,6 +677,111 @@
                 background: var(--dark-bg);
                 border-bottom: 1px solid var(--border-color);
             }
+
+            .hero {
+                min-height: auto;
+                padding-top: clamp(2rem, 5vw, 3rem);
+                padding-bottom: clamp(2rem, 5vw, 3rem);
+            }
+
+            .hero-cta {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .hero-cta .btn {
+                width: 100%;
+            }
+
+            .steps-grid,
+            .rules-grid,
+            .who-list,
+            .reels-container {
+                grid-template-columns: 1fr;
+            }
+
+            .rewards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .rules-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .reels-container {
+                grid-template-columns: none;
+                grid-auto-flow: column;
+                grid-auto-columns: calc(50% - 0.375rem);
+                grid-template-rows: 1fr;
+                gap: 0.75rem;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .reel-item {
+                min-width: 0;
+                scroll-snap-align: start;
+            }
+
+            .step,
+            .reward-item,
+            .rule-card {
+                padding: 1.2rem;
+            }
+
+            .rule-card {
+                padding: 0.55rem;
+            }
+
+            .rule-card h4 {
+                font-size: 0.78rem;
+                line-height: 1.2;
+                gap: 0.4rem;
+            }
+
+            .rule-card p {
+                font-size: 0.68rem;
+                line-height: 1.25;
+            }
+
+            .rule-icon {
+                width: 20px;
+                height: 20px;
+                font-size: 0.65rem;
+            }
+
+            .reward-item {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 0.55rem;
+                gap: 0.35rem;
+            }
+
+            .reward-icon {
+                width: 24px;
+                height: 24px;
+                font-size: 0.85rem;
+            }
+
+            .reward-content h4 {
+                font-size: 0.75rem;
+                line-height: 1.2;
+            }
+
+            .reward-content p {
+                font-size: 0.68rem;
+                line-height: 1.25;
+            }
+
+            .cta-section {
+                padding: 2.2rem 1rem;
+            }
+
+            .cta-button {
+                width: 100%;
+                max-width: 360px;
+            }
         }
 
         /* Animations */
@@ -847,6 +954,13 @@
             border: none;
         }
 
+        .reel-video {
+            width: 100%;
+            height: auto;
+            display: block;
+            background: var(--dark-bg);
+        }
+
         .reel-unmute-hint {
             position: absolute;
             top: 50%;
@@ -895,10 +1009,6 @@
         <div class="header-container">
             <a href="#" class="logo">
                 <img src="/assets/logo.png" alt="Uniquz Snapbox Logo" class="logo-image">
-                <div class="logo-text-group">
-                    <span class="logo-brand">Uniquz Snapbox</span>
-                    <span class="logo-subtext">Pvt. Ltd.</span>
-                </div>
             </a>
             <nav>
                 <a href="#how">How It Works</a>
@@ -1004,40 +1114,68 @@
             </div>
 
             <div class="reels-container" id="reelsContainer">
-                <!-- Reel 1 -->
+                <!-- Video 1 -->
                 <div class="reel-item" data-reel-id="1">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
 
-                <!-- Reel 2 -->
+                <!-- Video 2 -->
                 <div class="reel-item" data-reel-id="2">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
 
-                <!-- Reel 3 -->
+                <!-- Video 3 -->
                 <div class="reel-item" data-reel-id="3">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
 
-                <!-- Reel 4 -->
+                <!-- Video 4 -->
                 <div class="reel-item" data-reel-id="4">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
 
-                <!-- Reel 5 -->
+                <!-- Video 5 -->
                 <div class="reel-item" data-reel-id="5">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
 
-                <!-- Reel 6 -->
+                <!-- Video 6 -->
                 <div class="reel-item" data-reel-id="6">
-                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
-                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <!-- Video 7 -->
+                <div class="reel-item" data-reel-id="7">
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <!-- Video 8 -->
+                <div class="reel-item" data-reel-id="8">
+                    <video class="reel-video" controls muted playsinline preload="metadata">
+                        <source src="Video-156.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
                 </div>
             </div>
 
@@ -1318,41 +1456,39 @@
             }
         }
 
-        // Horizontal scroll hint for mobile reels
+        // Auto-scroll reels on mobile (slow & continuous)
         const reelsContainer = document.getElementById('reelsContainer');
-        if (reelsContainer && window.innerWidth < 600) {
-            // Add subtle scroll indicator animation (optional)
-            let scrolled = false;
-            reelsContainer.addEventListener('scroll', () => {
-                scrolled = true;
-            });
-        }
+        if (reelsContainer && window.innerWidth < 768) {
+            let autoScrollRaf;
+            let isPaused = false;
 
-        // Handle reel click to unmute
-        document.querySelectorAll('.reel-item').forEach((reelItem) => {
-            reelItem.addEventListener('click', function(e) {
-                // Find the Instagram iframe within this reel
-                const instagramEmbed = this.querySelector('.instagram-media');
-                
-                if (instagramEmbed) {
-                    // Instagram will handle the click natively to show full reel with sound
-                    // The native Instagram embed automatically unmutes on click
-                    
-                    // Show visual feedback
-                    const hint = this.querySelector('.reel-unmute-hint');
-                    if (hint) {
-                        hint.style.opacity = '0';
+            const step = () => {
+                if (!isPaused) {
+                    const maxScroll = reelsContainer.scrollWidth - reelsContainer.clientWidth;
+                    const next = reelsContainer.scrollLeft + 0.4;
+
+                    if (next >= maxScroll - 1) {
+                        reelsContainer.scrollLeft = 0;
+                    } else {
+                        reelsContainer.scrollLeft = next;
                     }
                 }
-            });
-        });
+                autoScrollRaf = requestAnimationFrame(step);
+            };
 
-        // Reload Instagram embeds after DOM updates
-        if (window.instgrm) {
-            window.instgrm.Embeds.process();
+            const pause = () => {
+                isPaused = true;
+            };
+
+            const resume = () => {
+                isPaused = false;
+            };
+
+            autoScrollRaf = requestAnimationFrame(step);
+            reelsContainer.addEventListener('touchstart', pause, { passive: true });
+            reelsContainer.addEventListener('touchend', resume, { passive: true });
         }
     </script>
 
-    <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
