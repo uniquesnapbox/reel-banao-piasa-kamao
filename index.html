@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reel Banao, Paisa Kamao - Create Instagram Reels & Earn Rewards. Join our champion program by Uniquz Snapbox Pvt. Ltd.">
+    <meta name="keywords" content="earn money, reels, instagram, creators, passive income">
+    <title>Reel Banao, Paisa Kamao - Champion Program | Uniquz Snapbox</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-blue: #0B1C6D;
+            --primary-orange: #F36A1D;
+            --dark-bg: #000000;
+            --text-light: #FFFFFF;
+            --text-grey: #FFFFFF;
+            --card-bg: #0B1C6D;
+            --border-color: #0B1C6D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--text-light);
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 2.2vw + 1.2rem, 3rem);
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: clamp(1.6rem, 1.6vw + 1rem, 2rem);
+            margin-bottom: clamp(0.6rem, 1vw, 1rem);
+            color: var(--text-light);
+        }
+
+        h3 {
+            font-size: clamp(1.05rem, 1vw + 0.8rem, 1.3rem);
+            margin-bottom: clamp(0.35rem, 0.6vw, 0.5rem);
+        }
+
+        p {
+            color: var(--text-grey);
+            font-size: clamp(0.9rem, 0.4vw + 0.75rem, 1rem);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary-orange);
+            color: var(--text-light);
+            box-shadow: none;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: none;
+        }
+
+        .btn-primary:active {
+            transform: translateY(0);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--primary-orange);
+            color: var(--primary-orange);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-orange);
+            color: var(--text-light);
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--dark-bg);
+            border-bottom: 1px solid var(--border-color);
+            padding: clamp(0.5rem, 1vw, 0.75rem) clamp(0.75rem, 2vw, 1.5rem);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            position: relative;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            flex-shrink: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo:hover {
+            opacity: 0.9;
+        }
+
+        .logo-image {
+            height: clamp(36px, 4vw, 52px);
+            width: auto;
+            object-fit: contain;
+            filter: brightness(1.1);
+        }
+
+        .logo-text-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.1rem;
+        }
+
+        .logo-brand {
+            font-size: clamp(0.75rem, 0.6vw + 0.6rem, 0.9rem);
+            font-weight: 700;
+            color: var(--primary-blue);
+            line-height: 1;
+        }
+
+        .logo-subtext {
+            font-size: clamp(0.6rem, 0.5vw + 0.45rem, 0.7rem);
+            color: var(--primary-blue);
+            font-weight: 600;
+            line-height: 1;
+        }
+
+        .header-cta {
+            display: block;
+        }
+
+        .header-cta.show {
+            display: block;
+        }
+
+        .header-cta .btn {
+            padding: 8px 24px;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary-orange);
+        }
+
+        .hamburger-menu {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 6px;
+            background: none;
+            border: none;
+            padding: 0;
+        }
+
+        .hamburger-menu span {
+            width: 24px;
+            height: 2.5px;
+            background: var(--text-light);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .hamburger-menu.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .hamburger-menu.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger-menu.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
+        }
+
+        .mobile-nav {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: var(--dark-bg);
+            border-bottom: 1px solid var(--border-color);
+            flex-direction: column;
+            gap: 0;
+            padding: 1rem 0;
+            z-index: 99;
+        }
+
+        .mobile-nav.active {
+            display: flex;
+        }
+
+        .mobile-nav a {
+            padding: 0.8rem 1.5rem;
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            border-left: 3px solid transparent;
+        }
+
+        .mobile-nav a:hover {
+            color: var(--primary-orange);
+            border-left-color: var(--primary-orange);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--dark-bg);
+            padding: clamp(2.25rem, 3.5vw, 3.5rem) clamp(0.75rem, 2vw, 1.5rem);
+            text-align: center;
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: none;
+        }
+
+        .hero::after {
+            content: none;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            font-size: clamp(2.2rem, 3vw + 1rem, 3.5rem);
+        }
+
+        .hero-subheading {
+            color: var(--text-grey);
+            font-size: clamp(1rem, 1vw + 0.7rem, 1.3rem);
+            margin-bottom: clamp(1rem, 1.8vw, 1.8rem);
+        }
+
+        .hero-trust-line {
+            color: var(--primary-blue);
+            font-size: clamp(0.75rem, 0.6vw + 0.55rem, 0.9rem);
+            font-weight: 600;
+            letter-spacing: 0.2px;
+            margin-top: -1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.8rem;
+            justify-content: center;
+        }
+
+        .hero-cta .btn {
+            padding: clamp(8px, 1vw, 12px) clamp(18px, 1.8vw, 28px);
+            font-size: clamp(0.95rem, 0.6vw + 0.8rem, 1.1rem);
+        }
+
+        .powered-by {
+            font-size: 0.9rem;
+            color: var(--text-grey);
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .powered-by strong {
+            color: var(--primary-blue);
+        }
+
+        /* Sections Container */
+        section {
+            padding: clamp(1.8rem, 2.2vw, 3rem) clamp(0.75rem, 2vw, 2rem);
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background-color: var(--dark-bg);
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: clamp(1rem, 1.8vw, 1.8rem);
+        }
+
+        .step {
+            background: var(--card-bg);
+            padding: 1.8rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .step:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary-orange);
+            box-shadow: none;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 1rem;
+        }
+
+        .step h3 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .step p {
+            font-size: 0.95rem;
+        }
+
+        /* Rewards Section */
+        .rewards {
+            background-color: var(--dark-bg);
+        }
+
+        .rewards-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: clamp(1rem, 1.4vw, 1.4rem);
+        }
+
+        .reward-item {
+            background: var(--card-bg);
+            padding: 1.4rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-orange);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reward-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-orange);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .reward-content h4 {
+            color: var(--text-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .reward-content p {
+            font-size: 0.9rem;
+            color: var(--text-grey);
+        }
+
+        .disclaimer {
+            background: var(--primary-blue);
+            padding: 1.4rem;
+            border-radius: 10px;
+            border: 1px solid var(--primary-blue);
+            margin-top: 1.8rem;
+            text-align: center;
+        }
+
+        .disclaimer-icon {
+            color: var(--primary-orange);
+            font-size: 1.2rem;
+            margin-right: 0.5rem;
+        }
+
+        .disclaimer p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Rules Section */
+        .rules {
+            background-color: var(--dark-bg);
+        }
+
+        .rules-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(1rem, 1.3vw, 1.3rem);
+        }
+
+        .rule-card {
+            background: var(--card-bg);
+            padding: 1.3rem;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        .rule-card:hover {
+            border-color: var(--primary-blue);
+            box-shadow: none;
+        }
+
+        .rule-card h4 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .rule-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-orange);
+            font-size: 0.8rem;
+            flex-shrink: 0;
+        }
+
+        .rule-card p {
+            font-size: 0.95rem;
+        }
+
+        /* Who This Is For */
+        .who-section {
+            background-color: var(--dark-bg);
+        }
+
+        .who-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(0.8rem, 1vw, 1.3rem);
+        }
+
+        .who-item {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+            padding: 0.9rem;
+            background: var(--card-bg);
+            border-radius: 8px;
+            border-left: 3px solid var(--primary-orange);
+        }
+
+        .who-check {
+            color: var(--primary-orange);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .who-item p {
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 3rem 1.5rem;
+        }
+
+        .cta-section h2 {
+            font-size: 2rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 1.8rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 16px 48px;
+            font-size: 1.15rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-bg);
+            border-top: 2px solid var(--primary-blue);
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        .footer-divider {
+            width: 40px;
+            height: 3px;
+            background: var(--primary-blue);
+            margin: 1rem auto;
+        }
+
+        .footer-contact {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .footer-contact a {
+            color: var(--primary-orange);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-contact a:hover {
+            color: var(--text-light);
+        }
+
+        .footer-contact p {
+            color: var(--text-grey);
+            font-size: 0.95rem;
+        }
+
+        .footer-bottom {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-grey);
+        }
+
+        /* Sticky CTA Button */
+        .sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1rem;
+            background: var(--dark-bg);
+            z-index: 1000;
+        }
+
+        .sticky-cta.show {
+            display: block;
+        }
+
+        .sticky-cta .btn {
+            width: 100%;
+            padding: 12px 32px;
+        }
+
+        /* Responsive Design (size-only) */
+        @media (max-width: 1024px) {
+            .who-item {
+                padding: clamp(0.9rem, 1.2vw, 1.5rem);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                gap: clamp(0.5rem, 1vw, 1rem);
+            }
+
+            .hamburger-menu {
+                display: flex;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .header-cta {
+                display: none;
+            }
+
+            .mobile-nav {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--dark-bg);
+                border-bottom: 1px solid var(--border-color);
+            }
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .step,
+        .reward-item,
+        .rule-card {
+            animation: slideInUp 0.6s ease forwards;
+        }
+
+        .step:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+
+        .step:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .step:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        /* Utility Classes */
+        .text-orange {
+            color: var(--primary-orange);
+        }
+
+        .text-blue {
+            color: var(--primary-blue);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* Explainer Video Section */
+        .video-section {
+            background: var(--dark-bg);
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--dark-bg);
+            border: 2px solid var(--primary-blue);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: none;
+            transition: all 0.3s ease;
+        }
+
+        .video-container:hover {
+            border-color: var(--primary-orange);
+            box-shadow: none;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe,
+        .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-desc {
+            padding: 1.3rem;
+            text-align: center;
+            background: var(--dark-bg);
+            border-top: 1px solid var(--border-color);
+        }
+
+        .video-desc p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Creator Showcase Section */
+        .creator-showcase {
+            background: var(--dark-bg);
+        }
+
+        .showcase-caption {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--primary-orange);
+            font-weight: 600;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: var(--dark-bg);
+            border-radius: 8px;
+        }
+
+        .reels-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: clamp(1rem, 1.4vw, 1.8rem);
+            margin-top: 1.8rem;
+            overflow-x: auto;
+            padding: 1rem 0;
+            scroll-behavior: smooth;
+        }
+
+        .reels-container::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .reels-container::-webkit-scrollbar-track {
+            background: var(--dark-bg);
+            border-radius: 10px;
+        }
+
+        .reels-container::-webkit-scrollbar-thumb {
+            background: var(--primary-orange);
+            border-radius: 10px;
+        }
+
+        .reels-container::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-blue);
+        }
+
+        .reel-item {
+            background: var(--dark-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .reel-item:hover {
+            border-color: var(--primary-orange);
+            box-shadow: none;
+        }
+
+        .reel-wrapper {
+            position: relative;
+            width: 100%;
+            padding-bottom: 177.78%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .reel-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .reel-unmute-hint {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--dark-bg);
+            color: var(--primary-orange);
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 10;
+        }
+
+        .reel-item:hover .reel-unmute-hint {
+            opacity: 1;
+        }
+
+        /* Tablet & Desktop */
+        @media (min-width: 600px) {
+            .reels-container {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 1.5rem;
+                overflow-x: visible;
+            }
+
+            .reel-item {
+                min-width: auto;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .reels-container {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <img src="/assets/logo.png" alt="Uniquz Snapbox Logo" class="logo-image">
+                <div class="logo-text-group">
+                    <span class="logo-brand">Uniquz Snapbox</span>
+                    <span class="logo-subtext">Pvt. Ltd.</span>
+                </div>
+            </a>
+            <nav>
+                <a href="#how">How It Works</a>
+                <a href="#rewards">Rewards</a>
+                <a href="#rules">Rules</a>
+                <a href="#apply">Apply</a>
+            </nav>
+            <button class="hamburger-menu" id="hamburgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="#apply" class="btn btn-primary header-cta" id="headerCTA">Apply Now</a>
+        </div>
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#how">How It Works</a>
+            <a href="#rewards">Rewards</a>
+            <a href="#rules">Rules</a>
+            <a href="#apply">Apply</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Reel Banao, Paisa Kamao</h1>
+            <p class="hero-subheading">Create Instagram Reels & Earn Rewards</p>
+            <div class="hero-trust-line">No fake views • No re-upload • Weekly payout</div>
+            
+            <div class="hero-cta">
+                <a href="https://forms.gle/pxNsiKaFNptktsWdA" class="btn btn-primary" target="_blank">Apply Now</a>
+                <a href="#how" class="btn btn-secondary">Learn More</a>
+            </div>
+
+            <div class="powered-by">
+                Powered by <strong>Uniquz Snapbox Pvt. Ltd.</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explainer Video Section -->
+    <section class="video-section" id="video">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Watch How It Works</h2>
+                <p>Learn the complete process in 2 minutes</p>
+            </div>
+
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <!-- YouTube Embed with Autoplay & Sound -->
+                    <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/d2pweewjzqA?autoplay=1&mute=1&playsinline=1&si=c69sjX-huS-O-1oo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+                    <!-- Alternative: Use MP4 video file
+                    <video controls muted preload="metadata">
+                        <source src="path/to/video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    -->
+                </div>
+                <div class="video-desc">
+                    <p>This video explains the full process, rules, and rewards structure. See exactly how creators are earning through the Champion Program.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Simple steps to start earning</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Apply & Get Approved</h3>
+                    <p>Submit your application and get approved by our team within 24 hours</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Create Reels as per Script</h3>
+                    <p>Receive scripts from us and create engaging Instagram Reels following our guidelines</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Earn Coins & Weekly Payout</h3>
+                    <p>Earn coins based on views and get weekly payouts directly to your account</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creator Showcase Section -->
+    <section class="creator-showcase" id="showcase">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Creators Already Earning</h2>
+                <p>Real success stories from our community</p>
+            </div>
+
+            <div class="reels-container" id="reelsContainer">
+                <!-- Reel 1 -->
+                <div class="reel-item" data-reel-id="1">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+
+                <!-- Reel 2 -->
+                <div class="reel-item" data-reel-id="2">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+
+                <!-- Reel 3 -->
+                <div class="reel-item" data-reel-id="3">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+
+                <!-- Reel 4 -->
+                <div class="reel-item" data-reel-id="4">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+
+                <!-- Reel 5 -->
+                <div class="reel-item" data-reel-id="5">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+
+                <!-- Reel 6 -->
+                <div class="reel-item" data-reel-id="6">
+                    <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DI0cmiQSIeZ/?utm_source=ig_web_copy_link" data-instgrm-version="14" style="background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"></blockquote>
+                    <div class="reel-unmute-hint">🔊 Click to unmute</div>
+                </div>
+            </div>
+
+            <div class="showcase-caption">
+                ✨ Real creators. Real content. Real process. ✨
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section class="rewards" id="rewards">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Earn Rewards</h2>
+                <p>Transparent and competitive reward structure</p>
+            </div>
+
+            <div class="rewards-grid">
+                <div class="reward-item">
+                    <div class="reward-icon">💰</div>
+                    <div class="reward-content">
+                        <h4>4000 Coins Per Reel</h4>
+                        <p>Get 4000 coins for every approved reel you submit</p>
+                    </div>
+                </div>
+
+                <div class="reward-item">
+                    <div class="reward-icon">👁️</div>
+                    <div class="reward-content">
+                        <h4>1000 Coins per 1K Views</h4>
+                        <p>Earn additional coins based on views within 7 days</p>
+                    </div>
+                </div>
+
+                <div class="reward-item">
+                    <div class="reward-icon">💵</div>
+                    <div class="reward-content">
+                        <h4>100 Coins = ₹1</h4>
+                        <p>Direct conversion rate for easy redemption</p>
+                    </div>
+                </div>
+
+                <div class="reward-item">
+                    <div class="reward-icon">💳</div>
+                    <div class="reward-content">
+                        <h4>Weekly Payouts</h4>
+                        <p>Get paid every week directly to your bank account</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <p><span class="disclaimer-icon">⚠️</span><strong>Disclaimer:</strong> Income is not guaranteed. Earnings depend on reel approval, views, and engagement. This program requires effort and quality content creation. Results may vary based on individual performance and content quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section class="rules" id="rules">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Important Rules</h2>
+                <p>Please follow these guidelines to maintain a fair program</p>
+            </div>
+
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <h4><span class="rule-icon">✓</span> No Re-uploads</h4>
+                    <p>Do not re-upload or re-post reels. Each submission must be original and unique.</p>
+                </div>
+
+                <div class="rule-card">
+                    <h4><span class="rule-icon">✓</span> No Fake Views</h4>
+                    <p>Do not use bots or fake engagement tools. All content must have organic reach.</p>
+                </div>
+
+                <div class="rule-card">
+                    <h4><span class="rule-icon">✓</span> Original Content</h4>
+                    <p>Create only original content. No copying, plagiarism, or unauthorized usage allowed.</p>
+                </div>
+
+                <div class="rule-card">
+                    <h4><span class="rule-icon">✓</span> Final Decision</h4>
+                    <p>Uniquz Snapbox Team has the final say on reel approval and payment disputes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who This Is For -->
+    <section class="who-section">
+        <div class="section-container">
+            <div class="section-title">
+                <h2>Who This Is For</h2>
+                <p>Perfect for these types of creators</p>
+            </div>
+
+            <div class="who-list">
+                <div class="who-item">
+                    <div class="who-check">✓</div>
+                    <p>Serious Content Creators</p>
+                </div>
+
+                <div class="who-item">
+                    <div class="who-check">✓</div>
+                    <p>Reels-Focused Users</p>
+                </div>
+
+                <div class="who-item">
+                    <div class="who-check">✓</div>
+                    <p>Passionate Performers</p>
+                </div>
+
+                <div class="who-item">
+                    <div class="who-check">✓</div>
+                    <p>Dedicated Influencers</p>
+                </div>
+            </div>
+
+            <div class="who-list" style="margin-top: 2rem;">
+                <div class="who-item" style="background: var(--card-bg); border-left-color: var(--primary-blue);">
+                    <div class="who-check" style="color: var(--primary-blue);">✗</div>
+                    <p style="color: var(--text-grey);">Not for shortcut seekers or bot users</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="apply">
+        <div class="section-container">
+            <h2>Ready to Start Earning?</h2>
+            <p>Join thousands of creators who are already earning through the Reel Banao, Paisa Kamao program.</p>
+            <a href="https://forms.gle/pxNsiKaFNptktsWdA" class="btn btn-primary cta-button" target="_blank">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">Uniquz Snapbox Pvt. Ltd.</div>
+            <div class="footer-divider"></div>
+            
+            <div class="footer-contact">
+                <p><strong>Contact Us</strong></p>
+                <a href="tel:+917099481497">📱 +91 7099481497</a>
+                <a href="mailto:uniquesnapbox@gmail.com">📧 uniquesnapbox@gmail.com</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uniquz Snapbox Pvt. Ltd. All rights reserved. | Reel Banao, Paisa Kamao - Champion Program</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Button -->
+    <div class="sticky-cta" id="stickyCTA">
+        <a href="https://forms.gle/pxNsiKaFNptktsWdA" class="btn btn-primary" target="_blank">Apply Now - Start Earning</a>
+    </div>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburgerMenu = document.getElementById('hamburgerMenu');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileNavLinks = mobileNav.querySelectorAll('a');
+
+        hamburgerMenu.addEventListener('click', () => {
+            hamburgerMenu.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+        });
+
+        // Close menu when a link is clicked
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburgerMenu.classList.remove('active');
+                mobileNav.classList.remove('active');
+            });
+        });
+
+        // Sticky CTA visibility
+        window.addEventListener('scroll', function() {
+            const stickyCTA = document.getElementById('stickyCTA');
+            const headerCTA = document.getElementById('headerCTA');
+            const applySection = document.getElementById('apply');
+            
+            // Show sticky CTA only on mobile and when not near the apply section
+            if (window.innerWidth < 768) {
+                const applySectionPosition = applySection.offsetTop;
+                const scrollPosition = window.scrollY + window.innerHeight;
+                
+                if (scrollPosition < applySectionPosition) {
+                    stickyCTA.classList.add('show');
+                } else {
+                    stickyCTA.classList.remove('show');
+                }
+            } else {
+                stickyCTA.classList.remove('show');
+            }
+
+            // Show header CTA button on tablet/desktop after scroll
+            if (window.innerWidth >= 768) {
+                const heroSection = document.querySelector('.hero');
+                const heroPosition = heroSection.offsetTop + heroSection.offsetHeight;
+                
+                if (window.scrollY > heroPosition * 0.3) {
+                    headerCTA.classList.add('show');
+                } else {
+                    headerCTA.classList.remove('show');
+                }
+            }
+
+            // Lazy load reels when they come into view
+            const reelsContainer = document.getElementById('reelsContainer');
+            if (reelsContainer) {
+                const reels = reelsContainer.querySelectorAll('.reel-item');
+                reels.forEach(reel => {
+                    const rect = reel.getBoundingClientRect();
+                    const isVisible = rect.top < window.innerHeight && rect.bottom > 0;
+                    
+                    if (isVisible) {
+                        reel.style.opacity = '1';
+                    }
+                });
+            }
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.step, .reward-item, .rule-card, .reel-item, .who-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Initial sticky CTA check
+        window.dispatchEvent(new Event('scroll'));
+
+        // Video play tracking
+        const videoContainer = document.querySelector('.video-container');
+        if (videoContainer) {
+            const iframe = videoContainer.querySelector('iframe');
+            if (iframe) {
+                iframe.addEventListener('click', function() {
+                    // Video will auto-play when clicked
+                });
+            }
+        }
+
+        // Horizontal scroll hint for mobile reels
+        const reelsContainer = document.getElementById('reelsContainer');
+        if (reelsContainer && window.innerWidth < 600) {
+            // Add subtle scroll indicator animation (optional)
+            let scrolled = false;
+            reelsContainer.addEventListener('scroll', () => {
+                scrolled = true;
+            });
+        }
+
+        // Handle reel click to unmute
+        document.querySelectorAll('.reel-item').forEach((reelItem) => {
+            reelItem.addEventListener('click', function(e) {
+                // Find the Instagram iframe within this reel
+                const instagramEmbed = this.querySelector('.instagram-media');
+                
+                if (instagramEmbed) {
+                    // Instagram will handle the click natively to show full reel with sound
+                    // The native Instagram embed automatically unmutes on click
+                    
+                    // Show visual feedback
+                    const hint = this.querySelector('.reel-unmute-hint');
+                    if (hint) {
+                        hint.style.opacity = '0';
+                    }
+                }
+            });
+        });
+
+        // Reload Instagram embeds after DOM updates
+        if (window.instgrm) {
+            window.instgrm.Embeds.process();
+        }
+    </script>
+
+    <script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
